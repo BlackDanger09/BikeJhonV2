@@ -1,0 +1,91 @@
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax + Navegación</title>
+    
+  </head>
+  <link rel="stylesheet" href="css/styles.css">
+  <body>
+
+    <!-- NAVBAR CON ANCLAS -->
+    <!--
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-nosotros">Sobre Nosotros</a>
+      <a href="#segunda">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    -->
+    <nav>
+      <button onclick="irA('inicio')">Inicio</button>
+      <button onclick="irA('sobre-nosotros')">Servicios</button>
+      <button onclick="window.location.href='galeria.html';" >Galeria</button>
+      <button onclick="irA('contacto')">Contacto</button>
+      <button onclick="window.location.href='juego.html';" >Premios</button>
+    </nav>
+
+    <!-- SECCIÓN 1: Parallax con imagen de montaña -->
+    <section class="parallax" id="inicio">
+      <div class="parallax-texto">
+        <h1>Bienvenidos a BikeJhon</h1>
+        <p>La mejor pagina para poder ver las motos que te encantan</p>
+        <p class="hint-teclado">
+          Presiona <span class="tecla">S</span> para ir a Sobre Nosotros
+          &nbsp;|&nbsp;
+          <span class="tecla">A</span> para ir a Contacto
+        </p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: Contenido normal -->
+    <section class="seccion-contenido" id="sobre-nosotros">
+      <h2>Nosotros</h2>
+      <p>
+      En BikeJhon vivimos la pasión por las motos de alto cilindraje. No solo se trata de movilidad, se trata de libertad, adrenalina y estilo de vida.
+Nacimos con el objetivo de ofrecer experiencias únicas sobre dos ruedas, conectando a quienes sienten el mismo amor por la velocidad, la carretera y la aventura. Cada ruta, cada salida y cada proyecto está pensado para quienes ven en su moto mucho más que un medio de transporte.
+Trabajamos para brindarte calidad, confianza y una comunidad donde cada rider se sienta parte de algo más grande. Ya sea que busques personalización, experiencias o simplemente compartir esta pasión, en BikeJhon encontrarás tu lugar.
+Porque no es solo rodar… es vivir la carretera.
+      </p>
+      <button class="boton-nav" onclick="irA('experiencias')">
+        Conoce nuestros clientes ↓
+      </button>
+    </section>
+
+  <!-- SECCIÓN 2: Contenido normal -->
+  <section class="seccion-contenido scroll" id="experiencias">
+      <h2>Galeria de las mejores motos </h2>
+      <p>
+       Aca podas observar las mejores motos de alto cilindraje, con sus caracteristicas y precios, para que puedas elegir la que mas te guste y se adapte a tu estilo de vida.
+      </p>
+      <button class="boton-nav" onclick="irA('segunda')">
+        Galeria de Motos ↓
+      </button>
+    </section>
+
+    <!-- SECCIÓN 3: Parallax con imagen de bosque -->
+    <section class="parallax" id="segunda">
+      <div class="parallax-texto">
+        <h1>Galería</h1>
+        <p>Aca puedes ver nuestras motos favoritas</p>
+        <button class="boton-nav" onclick="window.location.href='galeria.html';" >Galeria</button>
+      </div>
+      
+    </section>
+
+
+
+    <!-- SECCIÓN 4: Contenido normal -->
+    <section class="seccion-contenido" id="contacto">
+      <h2>Contacto</h2>
+      <p>
+Nuestra seccion de contacto es donde nos podras contactar para cualquier consulta, sugerencia o para solicitar nuestros servicios. Estamos aqui para ayudarte a encontrar la moto de tus sueños y brindarte la mejor
+        <code>scrollIntoView</code>
+      </p>
+      <button class="boton-nav" onclick="irA('inicio')">
+        Volver al inicio ↑
+      </button>
+    </section>
+    <script src="js/index.js"></script>
+  </body>
+  </html>
